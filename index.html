@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Figura exclusiva de Shaolin Wu-Tang - Colección limitada">
+    <title>Shaolin Wu-Tang - Venta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="animated-background layer1"></div>
+    <div class="animated-background layer2"></div>
+    <div class="animated-background layer3"></div>
+    <div class="container">
+        <header>
+            <h1 class="title">Shaolin Wu-Tang</h1>
+            <p class="subtitle">Colección Exclusiva</p>
+        </header>
+
+        <main class="product-section">
+            <div class="product-image-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="carouselTrack">
+                        <div class="carousel-slide active">
+                            <img src="assets/01.jpeg" alt="Figura Shaolin Wu-Tang - Vista 1" class="product-image">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/02.jpeg" alt="Figura Shaolin Wu-Tang - Vista 2" class="product-image">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/03.jpeg" alt="Figura Shaolin Wu-Tang - Vista 3" class="product-image">
+                        </div>
+                    </div>
+                    <button class="carousel-btn carousel-prev" id="prevBtn">‹</button>
+                    <button class="carousel-btn carousel-next" id="nextBtn">›</button>
+                    <div class="carousel-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-info">
+                <div class="price-section">
+                    <span class="price-label">Precio:</span>
+                    <span class="price" id="price">$0.00</span>
+                </div>
+
+                <div class="description-section">
+                    <h2>Descripción del Producto</h2>
+                    <p class="description" id="description">
+                        Figura coleccionable de alta calidad de Shaolin Wu-Tang. 
+                        Detalles excepcionales y acabado premium. 
+                        Edición limitada.
+                    </p>
+                </div>
+
+                <div class="features-section">
+                    <h3>Características:</h3>
+                    <ul class="features-list">
+                        <li>✅ Material: <span id="material">RESINA SÓLIDA</span></li>
+                        <li>✅ Altura: <span id="height">13 cm</span></li>
+                        <li>✅ Ancho: <span id="width">12.5 cm</span></li>
+                        <li>✅ Fondo: <span id="depth">8 cm</span></li>
+                    </ul>
+                </div>
+
+                <div class="contact-section">
+                    <h3>¿Interesado en comprar?</h3>
+                    <p>Contacta con nosotros para más información</p>
+                    <button class="contact-btn" id="contactBtn">Contactar</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 - Todos los derechos reservados</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
